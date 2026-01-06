@@ -6,12 +6,9 @@ export interface UserTS extends Document {
 	email: string;
 	password: string;
 	phone_no: string;
-<<<<<<< HEAD
 	is_verified: boolean;
 	otp: string | null;
 	expiry_time: Date | null;
-=======
->>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
 }
 
 const userSchema: Schema<UserTS> = new Schema(
@@ -43,7 +40,6 @@ const userSchema: Schema<UserTS> = new Schema(
 			minlength: 11,
 			maxlength: 11,
 		},
-<<<<<<< HEAD
 		is_verified: {
     		type: Boolean,
     		default: false,
@@ -59,8 +55,6 @@ const userSchema: Schema<UserTS> = new Schema(
 			default: null
     	},
 
-=======
->>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
 	},
 	{
 		timestamps: true, 

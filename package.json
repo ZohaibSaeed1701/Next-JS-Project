@@ -12,23 +12,17 @@
     "bcrypt": "^6.0.0",
     "bcryptjs": "^3.0.3",
     "dotenv": "^17.2.3",
-<<<<<<< HEAD
     "mongoose": "^9.1.2",
     "next": "16.1.1",
     "nodemailer": "^7.0.12",
-=======
     "next": "16.1.1",
->>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
-<<<<<<< HEAD
     "@types/nodemailer": "^7.0.4",
-=======
->>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",

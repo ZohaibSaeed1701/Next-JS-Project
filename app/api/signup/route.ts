@@ -1,7 +1,7 @@
 import dbConnect from "@/app/lib/databaseConnection";
 import User from "@/app/models/user.model";
 import bcrypt from "bcryptjs";
-<<<<<<< HEAD
+
 import { sendEmail } from "@/app/lib/emailNodeMailer";
 
 function generate_otp(){
@@ -10,8 +10,6 @@ function generate_otp(){
 
     return otp;
 }
-=======
->>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
 
 export async function POST (request: Request){
     
@@ -45,27 +43,22 @@ export async function POST (request: Request){
 
         const hashpassword = await bcrypt.hash(password, 10);
 
-<<<<<<< HEAD
+
         const expiry_times = new Date(Date.now() + 60 * 60 * 1000);
 
         const new_otp = generate_otp();
         
         await sendEmail(email, `Your OTP is: ${new_otp}`);
 
-=======
->>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
         const newUser = new User({
             first_name,
 	        last_name,
 	        email,
     	    password: hashpassword,
         	phone_no,
-<<<<<<< HEAD
-    	    is_verified: false,
+            is_verified: false,
 	        otp: new_otp,
 	        expiry_time: expiry_times,
-=======
->>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
         });
 
         await newUser.save();
