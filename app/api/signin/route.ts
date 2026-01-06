@@ -4,7 +4,11 @@ import bcript from "bcryptjs";
 
 export async function POST (request: Request){
 
+<<<<<<< HEAD
     const { email, password, otp } = await request.json();
+=======
+    const { email, password } = await request.json();
+>>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
     try{
 
         await dbConnect();
@@ -33,6 +37,7 @@ export async function POST (request: Request){
 
         const databasePassword = email_already_exist.password;
         const isPasswordCorrect = await bcript.compare(password, databasePassword);
+<<<<<<< HEAD
         const databaseOtp = email_already_exist.otp;
 
         if(databaseOtp != otp){
@@ -45,6 +50,9 @@ export async function POST (request: Request){
             });
         }
 
+=======
+        
+>>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
         if(!isPasswordCorrect){
             return new Response(JSON.stringify(
             {
@@ -56,6 +64,7 @@ export async function POST (request: Request){
             });
         }
 
+<<<<<<< HEAD
         if(email_already_exist.expiry_time && email_already_exist.expiry_time?.getTime() > Date.now()){
             return new Response(JSON.stringify(
             {
@@ -73,6 +82,8 @@ export async function POST (request: Request){
         email_already_exist.expiry_time = null;
 
         await email_already_exist.save();
+=======
+>>>>>>> 4d32574e3c640f9568aa23084b90a21549d16954
         return new Response(JSON.stringify(
             {
                 success: true,
